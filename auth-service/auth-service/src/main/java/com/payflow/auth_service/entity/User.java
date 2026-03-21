@@ -14,7 +14,7 @@ import lombok.Setter;
 import lombok.ToString;
 
 @Entity
-@Table(name="USERS")
+@Table(name="users")
 @Getter
 @Setter
 @ToString
@@ -28,21 +28,21 @@ public class User {
 	@Column(name = "ID")
     private Long id;
 
-    @Column(name = "EMAIL", nullable = false)
+    @Column(name = "email", nullable = false)
     private String email;
 
-    @Column(name = "PASSWORD", nullable = false)
+    @Column(name = "password", nullable = false)
     private String password;
 
-    @Column(name = "NAME", nullable = false)
+    @Column(name = "name", nullable = false)
     private String name;
 
-    @Column(name = "ROLE", nullable = false)
+    @Column(name = "role", nullable = false)
     private String role;
 	
-    @Column(name = "PHONE")
+    @Column(name = "phone")
     private String phone;
     
-    @Column(name = "USERID")
+    @Column(name = "user_id")
     private String userId;
 }
